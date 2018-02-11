@@ -8,6 +8,9 @@
     * [[3D]]
       * [[Entity]]
       * [[Physics]]
+      * **3D Importing**
+        * [[Model Importing]]
+        * [[Bullet Importing]]
       * [[Ray Tracing]]
       * [[Cameras]]
     * [[2D]]
