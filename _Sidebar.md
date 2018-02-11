@@ -1,5 +1,5 @@
 # Table of Contents
-  * **[[Wiki Style Guide]]**
+  * **[[Getting Started]]**
   * **Developer's Guide**
     * [[The Application Framework]]
       * [[The Life-Cycle]]
